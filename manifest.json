@@ -1,0 +1,27 @@
+{
+  "slug": "hubspot-hubspot-cnpj-enrichment-territory-le",
+  "name": "HubSpot CNPJ Enrichment & Territory Lead Router",
+  "platform": "hubspot",
+  "niche": "HubSpot App Marketplace • RevOps Data Enrichment & Routing",
+  "pitch_summary": "Instantly queries Brazil's Receita Federal via CNPJ on incoming HubSpot Company creation, fetches legal status, capital, and partner data, and deterministically routes leads to account executives using zip code and revenue matrices.",
+  "price_display": "R$ 297/mês",
+  "actions": [
+    "enrich_cnpj_data",
+    "calculate_routing_score",
+    "assign_deal_territory"
+  ],
+  "sample_payload": {
+    "cnpj_number": "45.983.142/0001-96",
+    "company_id": 98451234,
+    "state_uf": "SP",
+    "postal_code": "04578-000",
+    "annual_revenue_bracket": "R$ 10M - R$ 50M",
+    "validate_active_status": true
+  },
+  "scopes": [
+    "crm.objects.companies.read",
+    "crm.objects.companies.write",
+    "crm.objects.deals.write"
+  ],
+  "payment_url": "https://buy.stripe.com/cNifZj9kdaOm7KcfQD9MZ2t"
+}
